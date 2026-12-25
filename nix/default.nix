@@ -1,26 +1,26 @@
 # Prebuilt binary package. Build: nix-build -E 'with import <nixpkgs> {}; callPackage ./default.nix {}'
 { lib, stdenv, fetchurl }:
 let
-  version = "0.6.37";
+  version = "0.7.0";
   sources = {
     x86_64-linux = {
       url = "https://github.com/AndrewFribush/tokenpylon-releases/releases/download/v${version}/tokenpylon_${version}_linux_amd64.tar.gz";
-      hash = "sha256-pPYLy3Yy1vyJGrR3y6OcsT9HaUN5zPQtqLwe6G//MV4=";
+      hash = "sha256-bhFMpfzuUOu2D8vjYvXNisan/abFq9ZYjm1LH9c0w5I=";
       dir = "tokenpylon_${version}_linux_amd64";
     };
     aarch64-linux = {
       url = "https://github.com/AndrewFribush/tokenpylon-releases/releases/download/v${version}/tokenpylon_${version}_linux_arm64.tar.gz";
-      hash = "sha256-Dk2BXm663LUemnraTSsi8UHtARCgNuD2AFFQeYrMr0I=";
+      hash = "sha256-k65m2LUzjuxBLa8tBtrkQ/cb0Rm5feszItXHR7ViGYg=";
       dir = "tokenpylon_${version}_linux_arm64";
     };
     x86_64-darwin = {
       url = "https://github.com/AndrewFribush/tokenpylon-releases/releases/download/v${version}/tokenpylon_${version}_darwin_amd64.tar.gz";
-      hash = "sha256-sr7f6BQKwi1rCYEu/wn3IbB+PhZjqyfT5ep/UuwWc5o=";
+      hash = "sha256-WSrh6n7VScLyKYvWdSg3Kz15tmOfiDuomrk2+WIxUDk=";
       dir = "tokenpylon_${version}_darwin_amd64";
     };
     aarch64-darwin = {
       url = "https://github.com/AndrewFribush/tokenpylon-releases/releases/download/v${version}/tokenpylon_${version}_darwin_arm64.tar.gz";
-      hash = "sha256-0VfCvoMTYT5UU9u5RmctGMYQj99yQwE0WdlcQL4R50I=";
+      hash = "sha256-A4+s7/+BUY4pbyzUSh9fomPtC4PJbNeIm3vU/uQS+DE=";
       dir = "tokenpylon_${version}_darwin_arm64";
     };
   };
